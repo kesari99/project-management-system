@@ -1,0 +1,146 @@
+{
+  "users": {
+    "columns": {
+      "id": {
+        "type": "Sequelize.INTEGER",
+        "primaryKey": true,
+        "typeDetails": {
+          "isUUID": false,
+          "isString": false,
+          "isText": false,
+          "isInteger": true,
+          "isDate": false,
+          "isBoolean": false,
+          "isJSON": false,
+          "isEnum": false,
+          "enumValues": null
+        }
+      },
+      "email": {
+        "type": "Sequelize.STRING",
+        "allowNull": false,
+        "unique": true,
+        "typeDetails": {
+          "isUUID": false,
+          "isString": true,
+          "isText": false,
+          "isInteger": false,
+          "isDate": false,
+          "isBoolean": false,
+          "isJSON": false,
+          "isEnum": false,
+          "enumValues": null
+        }
+      },
+      "password": {
+        "type": "Sequelize.STRING",
+        "allowNull": false,
+        "typeDetails": {
+          "isUUID": false,
+          "isString": true,
+          "isText": false,
+          "isInteger": false,
+          "isDate": false,
+          "isBoolean": false,
+          "isJSON": false,
+          "isEnum": false,
+          "enumValues": null
+        }
+      },
+      "organizationId": {
+        "type": "Sequelize.STRING",
+        "typeDetails": {
+          "isUUID": false,
+          "isString": true,
+          "isText": false,
+          "isInteger": false,
+          "isDate": false,
+          "isBoolean": false,
+          "isJSON": false,
+          "isEnum": false,
+          "enumValues": null
+        }
+      },
+      "createdAt": {
+        "type": "Sequelize.DATE",
+        "typeDetails": {
+          "isUUID": false,
+          "isString": false,
+          "isText": false,
+          "isInteger": false,
+          "isDate": true,
+          "isBoolean": false,
+          "isJSON": false,
+          "isEnum": false,
+          "enumValues": null
+        }
+      },
+      "updatedAt": {
+        "type": "Sequelize.DATE",
+        "typeDetails": {
+          "isUUID": false,
+          "isString": false,
+          "isText": false,
+          "isInteger": false,
+          "isDate": true,
+          "isBoolean": false,
+          "isJSON": false,
+          "isEnum": false,
+          "enumValues": null
+        }
+      }
+    },
+    "indexes": []
+  },
+  "user_sessions": {
+    "columns": {
+      "sid": {
+        "type": "Sequelize.STRING",
+        "allowNull": false,
+        "primaryKey": true,
+        "typeDetails": {
+          "isUUID": false,
+          "isString": true,
+          "isText": false,
+          "isInteger": false,
+          "isDate": false,
+          "isBoolean": false,
+          "isJSON": false,
+          "isEnum": false,
+          "enumValues": null
+        }
+      },
+      "sess": {
+        "type": "Sequelize.JSON",
+        "allowNull": false,
+        "typeDetails": {
+          "isUUID": false,
+          "isString": false,
+          "isText": false,
+          "isInteger": false,
+          "isDate": false,
+          "isBoolean": false,
+          "isJSON": true,
+          "isEnum": false,
+          "enumValues": null
+        }
+      },
+      "expire": {
+        "type": "Sequelize.DATE",
+        "allowNull": false,
+        "typeDetails": {
+          "isUUID": false,
+          "isString": false,
+          "isText": false,
+          "isInteger": false,
+          "isDate": true,
+          "isBoolean": false,
+          "isJSON": false,
+          "isEnum": false,
+          "enumValues": null
+        }
+      }
+    },
+    "indexes": []
+  }
+}
